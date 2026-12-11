@@ -40,3 +40,13 @@ updates:
           - 'playwright'
           - 'vitest*'
         update-types: ['minor', 'patch']
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
+    groups:
+      github-actions:
+        patterns:
+          - '*'
