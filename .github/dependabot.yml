@@ -10,7 +10,7 @@ updates:
     schedule:
       interval: "weekly"
     cooldown:
-      default-days: 3
+      default-days: 5
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"] # ignore major updates in all deps
