@@ -11,6 +11,11 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 5
+      # Matches npmPreapprovedPackages in .yarnrc.yml
+      exclude:
+        - "@banno/*"
+        - "@jack-henry/*"
+        - "@jkhy/*"
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"] # ignore major updates in all deps
@@ -45,7 +50,7 @@ updates:
     schedule:
       interval: "weekly"
     cooldown:
-      default-days: 3
+      default-days: 5
     groups:
       github-actions:
         patterns:
