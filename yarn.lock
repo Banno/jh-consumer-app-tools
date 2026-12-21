@@ -1795,7 +1795,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@jack-henry/consumer-tools@workspace:projects/jh-consumer-tools"
   dependencies:
-    "@jack-henry/jh-elements": "npm:^2.0.0-beta.8"
+    "@jack-henry/jh-elements": "npm:^2.7.1"
     "@jack-henry/jh-icons": "npm:^2.2.1"
     "@jack-henry/jh-tokens": "npm:^2.0.0"
     "@jack-henry/web-component-router": "npm:^3.14.0"
@@ -1813,7 +1813,7 @@ __metadata:
     vite-plugin-static-copy: "npm:3.4.0"
     vitest: "npm:^4.1.12"
   peerDependencies:
-    "@jack-henry/jh-elements": ^2.0.0-beta.8
+    "@jack-henry/jh-elements": ^2.7.1
     "@jack-henry/jh-icons": ^2.2.1
     "@jack-henry/jh-tokens": ^2.0.0
     "@jack-henry/web-component-router": 3.12.2
@@ -1843,7 +1843,7 @@ __metadata:
   resolution: "@jack-henry/example-consumer-app@workspace:projects/create-consumer-app/example-consumer-app"
   dependencies:
     "@jack-henry/consumer-tools": "npm:*"
-    "@jack-henry/jh-elements": "npm:^2.0.0-beta.8"
+    "@jack-henry/jh-elements": "npm:^2.7.1"
     "@jack-henry/jh-icons": "npm:^2.2.1"
     "@jack-henry/jh-tokens": "npm:^2.0.0"
     "@jack-henry/web-component-router": "npm:3.14.0"
@@ -1859,7 +1859,7 @@ __metadata:
   resolution: "@jack-henry/example-development-sandbox@workspace:projects/development-sandbox"
   dependencies:
     "@jack-henry/consumer-tools": "npm:*"
-    "@jack-henry/jh-elements": "npm:^2.0.0-beta.8"
+    "@jack-henry/jh-elements": "npm:^2.7.1"
     "@jack-henry/jh-icons": "npm:^2.2.1"
     "@jack-henry/jh-tokens": "npm:^2.0.0"
     "@lit/context": "npm:^1.1.6"
@@ -1884,27 +1884,18 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@jack-henry/jh-elements@npm:^2.0.0-beta.8":
-  version: 2.0.0-beta.14
-  resolution: "@jack-henry/jh-elements@npm:2.0.0-beta.14"
+"@jack-henry/jh-elements@npm:^2.7.1":
+  version: 2.7.1
+  resolution: "@jack-henry/jh-elements@npm:2.7.1"
   dependencies:
-    "@jack-henry/jh-icons": "npm:2.0.0-beta.8"
-    "@jack-henry/jh-tokens": "npm:2.0.0-beta.9"
+    "@jack-henry/jh-icons": "npm:2.2.1"
+    "@jack-henry/jh-tokens": "npm:2.2.0"
     lit: "npm:3.3.1"
-  checksum: 10c0/25d37b71436d662fde01cf9f3f8167c44764b2a41a09381595d8a0fd09371398da39444bec87595896f0de8bf5c507ad7344f3b4bc2c4abe24eae098c6a35708
+  checksum: 10c0/f10b27b6881dcda22b3099972b870dcc41c7cf1fc215110fbe794277bb57cbe1c5472d6443d038bd2974a088d307b52cf2f60fb844dd0a7cda5d9129fe4257d0
   languageName: node
   linkType: hard
 
-"@jack-henry/jh-icons@npm:2.0.0-beta.8":
-  version: 2.0.0-beta.8
-  resolution: "@jack-henry/jh-icons@npm:2.0.0-beta.8"
-  dependencies:
-    lit: "npm:>=2.1.1 <4.0.0"
-  checksum: 10c0/5ab1ca15c99d895e7f47adfe53b9e6f6a2e74b8da8325dec5c816f63e47e65904f7cbeb111002cf950361bbe732f4c6296fb51d003195be62d41c9e9f7078163
-  languageName: node
-  linkType: hard
-
-"@jack-henry/jh-icons@npm:^2.2.1":
+"@jack-henry/jh-icons@npm:2.2.1, @jack-henry/jh-icons@npm:^2.2.1":
   version: 2.2.1
   resolution: "@jack-henry/jh-icons@npm:2.2.1"
   dependencies:
@@ -1913,10 +1904,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jack-henry/jh-tokens@npm:2.0.0-beta.9":
-  version: 2.0.0-beta.9
-  resolution: "@jack-henry/jh-tokens@npm:2.0.0-beta.9"
-  checksum: 10c0/f8adecdc9d7ef10d25d4d920846e324dc6403ae1b3f84bbabc5778006227462c17932fac26b542e42835449fbc59df100212594edefe6a7968ae5c62e0319ae4
+"@jack-henry/jh-tokens@npm:2.2.0":
+  version: 2.2.0
+  resolution: "@jack-henry/jh-tokens@npm:2.2.0"
+  checksum: 10c0/cd1fa9faa204a81470159c9473342883bd0cb07764a47ec7165c7c0b3766669a7a73158530bd35ed77bb09c9952685916ffa327dd143d39896649378401bbb93
   languageName: node
   linkType: hard
 
