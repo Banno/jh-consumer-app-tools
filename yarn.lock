@@ -1804,7 +1804,7 @@ __metadata:
     "@types/node": "npm:^22.20.7"
     "@vitest/browser": "npm:^4.1.12"
     "@vitest/browser-playwright": "npm:^4.1.12"
-    glob: "npm:^14.0.6"
+    glob: "npm:^14.0.9"
     lit: "npm:^3.3.2"
     openid-client: "npm:^6.9.1"
     playwright: "npm:^1.65.1"
@@ -3589,14 +3589,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^14.0.6":
-  version: 14.0.6
-  resolution: "glob@npm:14.0.6"
+"glob@npm:^14.0.9":
+  version: 14.0.9
+  resolution: "glob@npm:14.0.9"
   dependencies:
-    minimatch: "npm:^11.0.5"
+    minimatch: "npm:^11.0.8"
     minipass: "npm:^7.1.3"
     path-scurry: "npm:^3.0.0"
-  checksum: 10c0/5b8621a6a363abc630de0a542f0f8d0a919a0a5e154626b5fdf1e97425e8709783b0b27cc1eb9d65a5ce097db84e904fe50f8f1dc8c0579c49583c0ac30f8ac7
+  checksum: 10c0/61f17b5cdf8dc26d3e6a5d98a407bf97fcec862fb6c1fb06c3531b348a309431f6c9c1622ce499dee13ecf454e92a06507139f5e14ddad53caadd3ff7c0ed4ac
   languageName: node
   linkType: hard
 
