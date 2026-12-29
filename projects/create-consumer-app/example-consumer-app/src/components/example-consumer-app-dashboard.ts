@@ -86,7 +86,7 @@ export class ExampleConsumerAppDashboard extends RoutingMixin(LitElement) {
             size="small"
             accessible-label="search users"
             @click=${this.openSearchDialog}>
-            <jh-icon-magnifying-glass slot="jh-button-icon"></jh-icon-magnifying-glass>
+            <jh-icon-magnifying-glass slot="jh-button-icon-left"></jh-icon-magnifying-glass>
           </jh-button>
         </jh-consumer-card-header>
         <article>
@@ -94,21 +94,21 @@ export class ExampleConsumerAppDashboard extends RoutingMixin(LitElement) {
             <jh-list-item
               show-divider
               divider-inset="24"
-              ><jh-icon-user slot="jh-list-item-left"></jh-icon-user>
-              <div slot="jh-list-item-content">Jack Johnson</div></jh-list-item
-            >
+              primary-text="Jack Johnson">
+              <jh-icon-user slot="jh-list-item-left"></jh-icon-user>
+            </jh-list-item>
             <jh-list-item
               show-divider
               divider-inset="24"
-              ><jh-icon-user slot="jh-list-item-left"></jh-icon-user>
-              <div slot="jh-list-item-content">Fred Flintstone</div></jh-list-item
-            >
+              primary-text="Fred Flintstone">
+              <jh-icon-user slot="jh-list-item-left"></jh-icon-user>
+            </jh-list-item>
             <jh-list-item
               show-divider
               divider-inset="24"
-              ><jh-icon-user slot="jh-list-item-left"></jh-icon-user>
-              <div slot="jh-list-item-content">Barney Rubble</div></jh-list-item
-            >
+              primary-text="Barney Rubble">
+              <jh-icon-user slot="jh-list-item-left"></jh-icon-user>
+            </jh-list-item>
           </jh-list-group>
         </article>
         <footer slot="jh-card-footer">
