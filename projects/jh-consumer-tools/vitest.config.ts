@@ -11,6 +11,13 @@ export default defineConfig({
     projects: [
       {
         test: {
+          include: ['./__test__/**/*.test.ts'],
+          name: 'contract',
+          environment: 'node',
+        },
+      },
+      {
+        test: {
           include: ['./vite-plugins/__test__/**/*.test.ts'],
           name: 'plugins',
           environment: 'node',

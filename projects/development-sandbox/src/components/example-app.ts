@@ -236,7 +236,7 @@ export class ExampleApp extends LitElement {
             this.displayState = DISPLAY_STATES.LIST;
             this.selectedAccountId = null;
           }}>
-          <jh-icon-chevron-left slot="jh-button-icon"></jh-icon-chevron-left>
+          <jh-icon-chevron-left slot="jh-button-icon-left"></jh-icon-chevron-left>
         </jh-button>
         <div>
           <h2>${account.name}</h2>
@@ -260,7 +260,7 @@ export class ExampleApp extends LitElement {
             }}>
             <div slot="jh-list-item-left">
               <span>${tx.description}</span>
-              ${tx.pendingChallenge ? html`<jh-tag size="small" appearance="warning" label="Challenge Pending"></jh-tag>` : ''}
+              ${tx.pendingChallenge ? html`<jh-tag size="small" label="Challenge Pending"></jh-tag>` : ''}
             </div>
           </jh-list-item>
         `)}
@@ -280,7 +280,7 @@ export class ExampleApp extends LitElement {
             this.displayState = DISPLAY_STATES.DETAIL;
             this.selectedTransactionId = null;
           }}>
-          <jh-icon-chevron-left slot="jh-button-icon"></jh-icon-chevron-left>
+          <jh-icon-chevron-left slot="jh-button-icon-left"></jh-icon-chevron-left>
         </jh-button>
         <div>
           <h2>Challenge Transaction</h2>
